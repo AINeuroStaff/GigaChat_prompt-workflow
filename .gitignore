@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Версии проекта
+Ver_0.0/
+Ver_1.0/
+Ver_2.0/
+Ver_3.0/
+Ver_4.0/
+
+# Дополнительная информация
+.streamlit/
+.vscode/
+assets/
+
+
+# Конкретный файл с бэклогом
+БэкЛог по проекту GigaChat_Prompt_Workflow_Generator.txt
