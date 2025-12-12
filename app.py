@@ -58,7 +58,7 @@ def main() -> None:
         st.session_state["generated_prompt_buffer"] = ""
 
     st.title(
-        "NEW GENERATION TOOLS - Генератор Виртуальных Специалистов - β ВЕРСИЯ"
+        "Генератор Виртуальных Специалистов v00"
     )
 
     col_generate, col_reset = st.columns([3, 1])
