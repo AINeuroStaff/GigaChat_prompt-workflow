@@ -174,6 +174,13 @@ def generate_new_prompt() -> str:
             model_name=model_name,
         )
     except Exception as exc:
-        new_prompt_text = f"Ошибка при вызове GigaChat: {exc}"
+        msg = str(exc)
+        if "429" in msg or "Too Many Requests" in msg:
+            new_prompt_text = (
+                "GigaChat вернул ошибку 429 (Too Many Requests): превышен лимит запросов.\n"
+                "Подожди 1–2 минуты и попробуй снова."
+            )
+        else:
+            new_prompt_text = f"Ошибка при вызове GigaChat: {exc}"
 
     return new_prompt_text
